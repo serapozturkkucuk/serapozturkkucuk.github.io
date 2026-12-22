@@ -25,7 +25,7 @@ stats:
     label: Sprints
 ---
 
-<p class="case-context">Corvane Ingredients is a fictional B2B company that makes bakery and snack ingredients and sells them in four regions. The project uses free Developer Edition orgs, test users and practice data. This page shows the plan and progress so far; it is updated at each milestone.</p>
+<p class="case-context">Corvane Ingredients is a fictional B2B company that makes bakery and snack ingredients and sells them in four regions to three types of customer: food manufacturers, own-label producers and distributors. The project uses free Developer Edition orgs, test users and practice data. This page shows the plan and progress so far; it is updated at each milestone.</p>
 <p class="case-opening">One Salesforce org replaces regional spreadsheets and separate tools for sales, service, customer success and marketing. The project is run like a company project: a business case, a project plan, a Jira backlog of epics and user stories, a Confluence space for decisions and risks, and a milestone gate at the end of every sprint.</p>
 <p style="margin-top:8px;font-size:1rem;font-weight:400"><strong>Status, December 2026:</strong> Sprint 0 (planning). The plan, the Jira backlog for Sprint 1 and the Confluence space are complete; the build starts in Sprint 1.</p>
 
