@@ -3,7 +3,7 @@ title: Corvane Ingredients
 subtitle: A Global Salesforce Implementation, Planned and Run as a Project
 summary: A planned Salesforce implementation for a fictional global ingredients company, run in sprints with Jira and Confluence, from business case to release.
 status: in-progress
-status_label: In Progress · Sprint 0 of 8
+status_label: In Progress · Sprint 0 (Planning)
 featured: false
 order: 2
 card_date: 2026–27
@@ -58,8 +58,8 @@ stats:
     <p>Territories by region, one product catalogue with a price book per region, quotes in the customer's currency, and discount approvals by level: Regional Sales Director above 10% and Deal Desk above 20%. Web and trade-show leads are routed to the right regional queue.</p>
   </div>
   <div class="solution-item">
-    <h3>Service and Customer Success (Milestone M3)</h3>
-    <p>Entitlements and milestones for Standard and Premium support, with warnings before a response deadline is missed. A customer health score and a scheduled Flow that creates a renewal opportunity 90 days before a contract ends.</p>
+    <h3>Service, Customer Success and Automation (Milestones M3 and M4)</h3>
+    <p>Entitlements and milestones for Standard and Premium support, with warnings before a response deadline is missed. A customer health score and a scheduled Flow that creates a renewal opportunity 90 days before a contract ends. Screen Flows with fault paths, Dynamic Forms, quick actions and mobile pages follow in M4.</p>
   </div>
   <div class="solution-item">
     <h3>Security, Release and Extensions (Milestones M5 to M7)</h3>
