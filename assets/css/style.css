@@ -171,6 +171,8 @@ main.wrap :is(.lede,.case-context,.case-opening,.project-brief > p,.project-chap
 .experience-project {display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);overflow:hidden}
 .experience-project > div {display:grid;justify-items:start;align-content:center;gap:13px;padding:22px}
 .experience-project p {color:var(--ink-soft)}
+.experience-project + .experience-project {margin-top:16px}
+.experience-project.experience-project-text {grid-template-columns:minmax(0,1fr)}
 .experience-project-image {display:grid;place-items:center;min-height:320px;background:#F3F6F5;border-left:1px solid var(--line)}
 .experience-project-image img {width:100%;height:auto;max-height:480px;object-fit:contain;object-position:center}
 .jobs {display:grid;gap:15px;list-style:none;margin:0;padding:0}
