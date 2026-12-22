@@ -48,8 +48,8 @@ stats:
 
 <p>The plan answers the problems with ten epics, delivered in nine one-week sprints. Each epic belongs to a milestone, and each milestone has a gate that must be met before the next stage starts.</p>
 
-<div class="roadmap" aria-label="Project roadmap">
-  <div class="roadmap-head"><strong>Roadmap</strong><span>0 of 9 milestones passed · M0 in progress</span></div>
+<div class="roadmap" aria-label="Project milestones">
+  <div class="roadmap-head"><strong>Milestones</strong><span>0 of 9 milestones passed · M0 in progress</span></div>
   <div class="roadmap-bar" aria-hidden="true"><span style="width:4%"></span></div>
   <ol class="roadmap-steps">
     <li class="is-current"><span class="roadmap-top"><span class="roadmap-id">M0</span><span class="roadmap-state">In Progress</span></span><strong>Plan Approved</strong><span class="roadmap-sprint">Sprint 0</span></li>
