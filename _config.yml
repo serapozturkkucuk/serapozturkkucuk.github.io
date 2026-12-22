@@ -22,7 +22,7 @@ author:
   email: "serap.uk@outlook.com"
   # Put your CV PDF in the cv/ folder and write its path, for example: /cv/Your_CV.pdf
   # While it is empty, the Download CV buttons are hidden.
-  cv_file: "/cv/Serap_Ozturk-Kucuk_Salesforce_Administrator_CV.pdf"
+  cv_file: "/cv/SerapKucuk_CV_SalesforceAdmin_20261222.pdf"
 
 collections:
   projects:
