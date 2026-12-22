@@ -11,9 +11,13 @@
 </div>
 {% else %}
 <a class="project-tile" href="{{ p.url | relative_url }}" aria-label="View {{ p.title }} case study">
+  {% if p.card_image %}
   <div class="project-tile-media">
-    {% if p.card_image %}<img src="{{ p.card_image | relative_url }}" alt="{{ p.card_alt | default: p.title | escape }}" width="{{ p.card_image_width | default: 1400 }}" height="{{ p.card_image_height | default: 1249 }}" loading="{% if p.featured %}eager{% else %}lazy{% endif %}" decoding="async">{% endif %}
+    <img src="{{ p.card_image | relative_url }}" alt="{{ p.card_alt | default: p.title | escape }}" width="{{ p.card_image_width | default: 1400 }}" height="{{ p.card_image_height | default: 1249 }}" loading="{% if p.featured %}eager{% else %}lazy{% endif %}" decoding="async">
   </div>
+  {% else %}
+  <div class="project-tile-media project-tile-empty"><span>{{ p.card_date_label | default: 'In Progress' }}</span></div>
+  {% endif %}
   <div class="project-tile-body">
     {% if p.order %}<span class="solution-index">{{ p.order | prepend: "0" | slice: -2, 2 }}</span>{% endif %}
     <h2>{{ p.title }}</h2>
