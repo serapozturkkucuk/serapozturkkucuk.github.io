@@ -48,6 +48,22 @@ stats:
 
 <p>The plan answers the problems with ten epics, delivered in nine one-week sprints. Each epic belongs to a milestone, and each milestone has a gate that must be met before the next stage starts.</p>
 
+<div class="roadmap" aria-label="Project roadmap">
+  <div class="roadmap-head"><strong>Roadmap</strong><span>0 of 9 milestones passed · M0 in progress</span></div>
+  <div class="roadmap-bar" aria-hidden="true"><span style="width:4%"></span></div>
+  <ol class="roadmap-steps">
+    <li class="is-current"><span class="roadmap-top"><span class="roadmap-id">M0</span><span class="roadmap-state">In Progress</span></span><strong>Plan Approved</strong><span class="roadmap-sprint">Sprint 0</span></li>
+    <li><span class="roadmap-top"><span class="roadmap-id">M1</span><span class="roadmap-state">Planned</span></span><strong>Foundation</strong><span class="roadmap-sprint">Sprint 1</span></li>
+    <li><span class="roadmap-top"><span class="roadmap-id">M2</span><span class="roadmap-state">Planned</span></span><strong>Sales and Marketing</strong><span class="roadmap-sprint">Sprint 2</span></li>
+    <li><span class="roadmap-top"><span class="roadmap-id">M3</span><span class="roadmap-state">Planned</span></span><strong>Service and Success</strong><span class="roadmap-sprint">Sprint 3</span></li>
+    <li><span class="roadmap-top"><span class="roadmap-id">M4</span><span class="roadmap-state">Planned</span></span><strong>Automation and Screens</strong><span class="roadmap-sprint">Sprint 4</span></li>
+    <li><span class="roadmap-top"><span class="roadmap-id">M5</span><span class="roadmap-state">Planned</span></span><strong>Security and UAT</strong><span class="roadmap-sprint">Sprint 5</span></li>
+    <li><span class="roadmap-top"><span class="roadmap-id">M6</span><span class="roadmap-state">Planned</span></span><strong>Release 1.0</strong><span class="roadmap-sprint">Sprint 6</span></li>
+    <li><span class="roadmap-top"><span class="roadmap-id">M7</span><span class="roadmap-state">Planned</span></span><strong>Extensions</strong><span class="roadmap-sprint">Sprint 7</span></li>
+    <li><span class="roadmap-top"><span class="roadmap-id">M8</span><span class="roadmap-state">Planned</span></span><strong>Portfolio</strong><span class="roadmap-sprint">Sprint 8</span></li>
+  </ol>
+</div>
+
 <div class="solution-list">
   <div class="solution-item">
     <h3>Global Foundation (Milestone M1)</h3>

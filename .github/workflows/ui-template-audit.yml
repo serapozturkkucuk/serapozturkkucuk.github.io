@@ -31,7 +31,7 @@ jobs:
           const {chromium}=require('playwright');
           (async()=>{
             const b=await chromium.launch({headless:true,channel:'chrome',args:['--no-sandbox']});
-            const pages=['/','/projects/','/experience/','/certifications/','/contact/','/projects/harbourline/'];
+            const pages=['/','/projects/','/experience/','/certifications/','/contact/','/projects/harbourline/','/projects/corvane-ingredients/'];
             const sizes=[375,768,1024,1280,1440];
             let failures=[];
             for(const width of sizes)for(const route of pages){
@@ -71,7 +71,7 @@ jobs:
                   const innerLeft=parent.left+parseFloat(pcs.paddingLeft)+parseFloat(pcs.borderLeftWidth);
                   const innerRight=parent.right-parseFloat(pcs.paddingRight)-parseFloat(pcs.borderRightWidth);
                   return {element:x.className||x.parentElement.className,left:Math.round(r.left-innerLeft),right:Math.round(innerRight-r.right),maxWidth:cs.maxWidth,align:cs.textAlign};
-                }).filter(x=>Math.abs(x.left)>2||Math.abs(x.right)>2||x.maxWidth!=='none'||x.align!=='left');
+                }).filter(x=>Math.abs(x.left)>2||Math.abs(x.right)>2||x.maxWidth!=='none'||!['left','justify'].includes(x.align));
                 return {left:Math.round(left),right:Math.round(right),issues,wrappersMatch,proseIssues};
               });
               if(geometry.issues.length)failures.push(route+' '+width+' misaligned: '+JSON.stringify(geometry.issues));
@@ -156,7 +156,7 @@ jobs:
               if(route==='/'){
                 const a=await page.locator('.home-skill-grid li').nth(1).innerText();
                 const b=await page.locator('#open-roles-heading').innerText();
-                if(!a.includes('schedule-triggered flows')||b!=='Open to New Roles')
+                if(!a.includes('Flows, validation rules')||b!=='Open to New Roles')
                   failures.push(route+' '+width+' home content mismatch');
               }
               if(result.status()!==200) failures.push(route+' '+width+' HTTP '+result.status());

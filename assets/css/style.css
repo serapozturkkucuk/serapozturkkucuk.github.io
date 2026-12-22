@@ -379,6 +379,22 @@ figure.shot figcaption {font-size:var(--fs-small);color:var(--ink-soft)}
 .case-fixes > .case-fix:last-child,
 .project-chapter > .case-decision:last-child {border-bottom:0}
 
+/* Project roadmap (milestones) */
+.roadmap {margin:12px 0 22px;padding:18px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.roadmap-head {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 12px;margin-bottom:10px;font-size:var(--fs-small);color:var(--ink-soft)}
+.roadmap-head strong {font-size:var(--fs-body);color:var(--ink)}
+.roadmap-bar {height:6px;margin-bottom:16px;border-radius:999px;background:var(--teal-soft);overflow:hidden}
+.roadmap-bar span {display:block;height:100%;border-radius:999px;background:var(--champagne)}
+main.wrap .roadmap-steps {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.roadmap-steps li {display:grid;align-content:start;gap:4px;min-width:0;padding:12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--page)}
+.roadmap-top {display:flex;justify-content:space-between;align-items:center;gap:8px}
+.roadmap-id {font-weight:700;color:var(--teal-ink);font-variant-numeric:tabular-nums}
+.roadmap-state {font-size:.75rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-soft)}
+.roadmap-steps strong {line-height:1.3;color:var(--ink)}
+.roadmap-sprint {font-size:var(--fs-small);color:var(--ink-soft)}
+.roadmap-steps li.is-current {border-color:var(--teal);background:var(--teal-soft);box-shadow:inset 3px 0 0 var(--champagne)}
+.roadmap-steps li.is-current .roadmap-state,.roadmap-steps li.is-done .roadmap-state {color:var(--teal-ink)}
+@media(max-width:560px){.roadmap {padding:14px}main.wrap .roadmap-steps {grid-template-columns:minmax(0,1fr);gap:8px}.roadmap-steps li {grid-template-columns:34px minmax(0,1fr) auto;grid-template-areas:"id name state" "id sprint state";align-items:center;column-gap:10px;row-gap:2px;padding:10px 12px}.roadmap-top {display:contents}.roadmap-id {grid-area:id}.roadmap-state {grid-area:state}.roadmap-steps strong {grid-area:name}.roadmap-sprint {grid-area:sprint}}
 @media(prefers-reduced-motion:reduce){
   html {scroll-behavior:auto}
   .btn,.project-tile {transition:none}
